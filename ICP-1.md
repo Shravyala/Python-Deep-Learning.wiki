@@ -12,7 +12,7 @@ Below are softwares used:
 
 4. Github Desktop.
 
-**# Tasks performed in this ICP:**
+# Tasks performed in this ICP:
 
 # 1.Differences between python 2 and python 3 versions
 
