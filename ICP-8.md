@@ -101,7 +101,9 @@ Found out the binary_crossentropy loss as 31 and Accuracy with one hidden layer,
 ![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/ICP-8/Output%20Images/Breas%20Cancer_Output_1.PNG)
 
 **3.Normalize the data before feeding the data to the model and check how the normalization change your accuracy (code given below).**
+
 **from sklearn.preprocessing import StandardScaler**
+
 **sc = StandardScaler()**
 
 (a) For the above case, the data set considered is Breas Cancer.csv
