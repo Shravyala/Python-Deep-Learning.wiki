@@ -223,9 +223,9 @@ And the classification technique MultinomialNB is applied to calculate the accur
  
 ![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%204_Output_4.png)
 
-The Accuracy score using TFIDF technique is 95.87%
+The Accuracy score using TFIDF technique is 96.14%
 
-Whereas for Count Vectorizer technique, the accuracy score improved to 98.74%
+Whereas for Count Vectorizer technique, the accuracy score improved to 98.12%
 
 # Question-5:
 
