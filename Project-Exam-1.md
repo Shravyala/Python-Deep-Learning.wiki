@@ -16,7 +16,16 @@ This report illustrates how each task is performed such as way of approach, tech
 # Objectives: 
 
 The main objective of this assignment is to implement all the skills and knowledge which we have learnt during the 7 lectures of python course.
-The first question is to apply different classification techniques learnt. Second question comprises of finding the number of clusters that can be done using elbow method and to find silhouette score. The third question consists of creating a temperature prediction model and data visualization and evaluation. The fourth question works on conversion of text classification techniques like tfidf, count vectorizer etc. The fifth question comprises of finding the best algorithm for the dataset containing both numeric and non-numeric data types. This involves performing data analysis and applying classification algorithms.
+
+1. The first question is to apply different classification techniques learnt. 
+
+2. Second question comprises of finding the number of clusters that can be done using elbow method and to find silhouette score.
+ 
+3. The third question consists of creating a temperature prediction model and data visualization and evaluation. 
+
+4. The fourth question works on conversion of text classification techniques like tfidf, count vectorizer etc. 
+
+5. The fifth question comprises of finding the best algorithm for the dataset containing both numeric and non-numeric data types. This involves performing data analysis and applying classification algorithms.
 
 # Approaches/Methods:
 
