@@ -1,4 +1,4 @@
-# Lesson-9 (Word Embedding)
+# Lesson-10 (Word Embedding)
 
 In this ICP, we have learnt about what is word embedding, types of ANNs and Recurrent Neural Network.
 
