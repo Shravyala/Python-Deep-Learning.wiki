@@ -138,7 +138,7 @@ Below is the link for complete output.
 
 https://github.com/Shravyala/Python-Deep-Learning/blob/master/ICP-12/Output%20Images/ICP-12(3)_Output.txt
 
-**Video Link: **
+# Video Link:
 
 https://youtu.be/U7yCJK6qipA
 
