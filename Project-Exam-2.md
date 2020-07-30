@@ -50,6 +50,19 @@ This report illustrates how each task is performed such as way of approach, tech
 
 4. Ashish Sharma (Class ID:44)
 
+# Objectives: 
+
+The main objective of this assignment is to implement all the skills and knowledge which we have learnt during the 6 lectures of deep learning module.
+
+* The first question is to perform text classification using CNN model, apply Embedded layer and evaluating the model to see the overfitting problem. 
+
+* The Second question is performed in similar way to the first one, but instead of CNN model LSTM model is applied. 
+
+* The third question is image classification with CNN model, predicting one image from test data and also reporting the performance of the model with and without scaling. 
+
+* The fourth question works on creating a text generation language model and predicting the generated text which is passed on to the model. 
+
+* The fifth question is to apply the autoencoder and PCA on Cifar 10 data set and passing the result to CNN model and comparing the both models.
 
 # Approaches/Methods:
 
@@ -58,6 +71,99 @@ We have used deep learning techniques to solve these problems.
 # Work Division:
 
 We have divided the task in such a way that one person one question and then we clubbed all ours tasks together into one single source file, a video explaining each code, a detailed report of execution.
+
+# Task 1:
+
+**Implement text classification on the review’s sentiment dataset using CNN model.**
+
+**a. Include Embedding layer in the design of your models and report if that leads to a better performance.**
+
+**b. Plot loss of the model and report if you see any overfitting problem**
+
+**c. What techniques you can apply to fix overfitting model**
+	
+**Code:** 
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q1/Code%20part_1.PNG)
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q1/Code%20part_2.PNG)
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q1/Code%20part_3.PNG)
+
+a. Yes, using embedding layer increased the accuracy of our model as shown below:
+Accuracy without an embedding layer: 50.84%
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q1/Output_1.jpeg)
+
+Accuracy with an embedding layer: 63.62%
+ 
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q1/Output_2.jpeg)
+
+b. Our model shows an increase in loss after the second epoch which implies that there is an overfitting problem with our model.
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q1/Output_3.jpeg) 
+
+c. An overfitted model occurs when the learning rate is too high, in order to fix this problem the learning rate must be reduced.
+
+# Task 2:
+
+**Implement text classification on the 20news_group data set using LSTM model**
+
+**a.	Include Embedding layer in the design of your models and report if that leads to a better performance.**
+
+**b.	Plot loss of the model and report if you see any overfitting problem**
+
+**Code:**
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q2/task2-1.jfif)
+
+All the libraries required for the task are been imported and data has been fetched from the 20newsgroup dataset.
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q2/task2-2.jfif)
+ 
+All the target names available in the dataset have been printed, being a huge dataset it has many targets.
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q2/task2-3.jfif)
+ 
+Max features are taken as 20000 means that only 20000 unique words would be taken into consideration in the dataset. Only two target values alt.atheism and rec.autos are considered because taking all the target values in the code makes the resources exhausted and runtime ends.
+
+Vectorization has been done using TF-IDF with minimum value = 0.01 and maximum value = 0.95. todense() method is used to convert from sparse matrix to dense matrix has the vocabulary being huge in the dataset.
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q2/task2-4.jfif)
+ 
+1074 rows are taken as the input from the dataset.
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q2/task2-5.jfif)
+
+Model has been created with embedded layer in LSTM Model, model has been compiled, fitted and score and accuracy are calculated.
+Accuracy is 0.55
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q2/task2-6.jfif)
+
+Accuracy and loss are plotted using the history object.
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q2/task2-7.jfif) 
+
+Accuracy and Loss graphs are plotted against the epochs.
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q2/task2-8.jfif)
+ 
+Now, we are importing libraries for the other task with same dataset but without the embedded layer.
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q2/task2-9.jfif)
+ 
+Model has been built, compiled and fitted. History object is used to plot the graphs of accuracy and loss.
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q2/task2-10.jfif) 
+Epochs have been run and the accuracy is calculated. 
+Loss is 0.34
+Accuracy is 0.91 
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q2/task2-11.jfif)
+
+Accuracy and Loss graphs have been plotted using the history object.
+
+Observation: Accuracy has been decreased when embedded layer is added in the LSTM model.
 
 # Task 3:
 **Implement image classification with CNN model, using one of the below datasets:**
@@ -175,7 +281,41 @@ In this task, we have used the dataset of New York Times Comments and Headlines 
 
 **Code:**
 
+**For First part **
 
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q5/Code%20part_1.png)
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q5/Code%20part_2.png)
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q5/Code%20part_3.png)
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q5/Code%20part_4.png)
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q5/Code%20part_5.png)
+
+**Output for first part:**
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q5/autocnn_accuracy.jfif)
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q5/auto_loss.jfif)
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q5/auto_accuracy.jfif)
+
+**Code for Second part:**
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q5/Code_1.png)
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q5/Code_2.png)
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q5/Code_3.png)
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q5/Code_4.png)
+
+**Output of Second Part: **
+
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-2/Ouput%20images/Q5/PCA_accuracy.jfif)
+
+We can clearly see that when CNN is applied to output of autoencoder then the accuracy is 28.17. Whereas when we apply PCA to CIFAR10 dataset and then apply CNN the accuracy is almost double i.e.. 49.50. So we can clearly say that second scenario is good.
 
 # Data Sets:
 
@@ -199,6 +339,7 @@ There were not any strict parameters for these tasks. We have followed the instr
 
 After discussions with team members, tasks are shared among us for execution. After final execution of all the programs, we discussed about the approaches and methods followed in developing the code and getting the necessary output. Each task execution is briefed in the below video link.
 
+https://youtu.be/fph51y8bCOc
 
 # Conclusion:
 
